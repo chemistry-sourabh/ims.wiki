@@ -34,3 +34,7 @@ HAAS_USERNAME and
 HAAS_PASSWORD
 
 after this bmi --help can be used to see a doc for the CLI
+
+#Tests
+Just run the command python tests/test_ims.py after bmi is running
+Some of the modules can be skipped by adding the module name in the skiplist in test_ims.py
