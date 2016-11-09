@@ -40,7 +40,7 @@ This command provisions a node with an image. It also connects the node to a VLA
     [Success or An Error]
 
 ***
-showpro
+#showpro
 
     Usage: bmi showpro PROJECT
 
