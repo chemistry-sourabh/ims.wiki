@@ -79,3 +79,18 @@ This command can be used to create snapshots to preserve a node's state.
 ###Example
 
     bmi snap create bmi_infra node-100 new-snap
+
+##rm
+
+This command is used for deleting an existing snapshot
+
+    Usage: bmi snap rm PROJECT SNAP_NAME
+
+###Arguments List
+
+    PROJECT = The Name of the user's HIL Project.
+    SNAP_NAME = The Name of the Snapshot to delete.
+
+###Example
+
+    bmi snap rm bmi_infra old-snap
