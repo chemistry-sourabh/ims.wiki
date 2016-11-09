@@ -36,3 +36,17 @@ This command provisions a node with an image. It also connects the node to a VLA
 ###Example
 
     bmi dpro bmi_infra node-100 test-provision eth0
+
+***
+showpro
+
+    Usage: bmi showpro PROJECT
+
+###Arguments List
+
+    PROJECT = The Name of the user's HIL Project.
+
+###Example
+    
+    bmi showpro bmi_infra
+    [Should Get Table]
