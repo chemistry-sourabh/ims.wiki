@@ -23,3 +23,16 @@ This command provisions a node with an image. It also connects the node to a VLA
 
 ***
 #dpro
+
+    Usage: bmi dpro PROJECT NODE NETWORK NIC
+
+###Arguments List
+
+    PROJECT = The Name of the user's HIL Project.
+    NODE    = The Name of the node to provision. The Node should be registered in HIL.
+    NETWORK = The Name of the Network to connect the node to. The Network should exist in HIL.
+    NIC     = The Name of the NIC to connect. The NIC should be registered in HIL.
+
+###Example
+
+    bmi dpro bmi_infra node-100 test-provision eth0
