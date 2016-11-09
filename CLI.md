@@ -20,6 +20,7 @@ This command provisions a node with an image. It also connects the node to a VLA
 ###Example
 
     bmi pro bmi_infra node-100 centos-7.0 test-provision eth0
+    [Success or An Error]
 
 ***
 #dpro
@@ -36,6 +37,7 @@ This command provisions a node with an image. It also connects the node to a VLA
 ###Example
 
     bmi dpro bmi_infra node-100 test-provision eth0
+    [Success or An Error]
 
 ***
 showpro
@@ -50,3 +52,5 @@ showpro
     
     bmi showpro bmi_infra
     [Should Get Table]
+
+***
