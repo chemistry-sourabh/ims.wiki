@@ -76,6 +76,6 @@ This command can be used to create snapshots to preserve a node's state.
     NODE = The Name of the node to snapshot.
     SNAP_NAME = The Name of the New Snapshot.    
    
-##Example
+###Example
 
     bmi snap create bmi_infra node-100 new-snap
