@@ -62,13 +62,17 @@ This command shows the provisioned nodes
 
 This command has sub commands. Use this command to manipulate snapshots.
 
-***
 ##create
 
-This command can be used to create snapshots.
+This command can be used to create snapshots to preserve a node's state.
 
-    Usage: bmi snap create [OPTIONS] PROJECT NODE SNAP_NAME
+**Warning: The Node should be powered down to avoid corruption**
+
+    Usage: bmi snap create PROJECT NODE SNAP_NAME
 
 ###Arguments List
 
+    PROJECT = The Name of the user's HIL Project.
+    NODE = The Name of the node to snapshot.
+    SNAP_NAME = The Name of the New Snapshot.    
    
