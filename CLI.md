@@ -94,3 +94,14 @@ This command is used for deleting an existing snapshot
 ###Example
 
     bmi snap rm bmi_infra old-snap
+
+***
+#sha_lkrn
+
+This command is used to get the SHA1 of the ipxe.lkrn.
+
+    Usage: bmi sha_lkrn PROJECT
+
+###Arguments List
+
+    PROJECT = The Name of the user's HIL Project.
