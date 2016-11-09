@@ -1,0 +1,25 @@
+#BMI CLI Documentation
+
+This Doc gives Documentation for all the CLI commands.
+
+***
+#pro
+
+This command provisions a node with an image. It also connects the node to a VLAN.
+
+    Usage: bmi pro PROJECT NODE IMG NETWORK NIC
+
+###Arguments List
+
+    PROJECT = The Name of the user's HIL Project.
+    NODE    = The Name of the node to provision. The Node should be registered in HIL.
+    IMG     = The Name of the Image to provision
+    NETWORK = The Name of the Network to connect the node to. The Network should exist in HIL.
+    NIC     = The Name of the NIC to connect. The NIC should be registered in HIL.
+
+###Example
+
+    bmi pro bmi_infra node-100 centos-7.0 test-provision eth0
+
+***
+#dpro
