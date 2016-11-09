@@ -25,6 +25,8 @@ This command provisions a node with an image. It also connects the node to a VLA
 ***
 #dpro
 
+This command deprovisions a node. It also disconnects the node from the network.
+
     Usage: bmi dpro PROJECT NODE NETWORK NIC
 
 ###Arguments List
@@ -42,6 +44,8 @@ This command provisions a node with an image. It also connects the node to a VLA
 ***
 #showpro
 
+This command shows the provisioned nodes
+
     Usage: bmi showpro PROJECT
 
 ###Arguments List
@@ -54,3 +58,17 @@ This command provisions a node with an image. It also connects the node to a VLA
     [Should Get Table]
 
 ***
+#snap
+
+This command has sub commands. Use this command to manipulate snapshots.
+
+***
+##create
+
+This command can be used to create snapshots.
+
+    Usage: bmi snap create [OPTIONS] PROJECT NODE SNAP_NAME
+
+###Arguments List
+
+   
