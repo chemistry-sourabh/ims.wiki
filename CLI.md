@@ -105,3 +105,15 @@ This command is used to get the SHA1 of the ipxe.lkrn.
 ###Arguments List
 
     PROJECT = The Name of the user's HIL Project.
+
+***
+#sha_ipxe
+
+This command is used to get the SHA1 of the <node>.ipxe.
+
+    Usage: bmi sha_ipxe PROJECT NODE
+
+###Arguments List
+
+    PROJECT = The Name of the user's HIL Project.
+    NODE = The Name of the Node whose ipxe file should be hashed
